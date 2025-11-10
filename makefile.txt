@@ -1,0 +1,12 @@
+CC = gcc
+CFLAGS = -std=c11 -Wall -Wextra -O2 -g
+SRCS = main.c field.c interpreter.c parser.c untils.c
+TARGET = movedino
+
+$(TARGET): $(SRCS)
+    $(CC) $(CFLAGS) -o $@ $^
+
+clean:
+    rm -f $(TARGET)
+
+.PHONY: clean
